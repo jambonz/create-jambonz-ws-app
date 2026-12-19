@@ -52,7 +52,7 @@ const service = ({logger, makeService}) => {
                 model: {% if enableEnv %}env.sttModel{% else %}'nova-3'{% endif %},
               },
               think: {
-                model: {% if enableEnv %}env.llmModel{% else %}'gpt-4o-mini'{% endif %},
+                model: {% if enableEnv %}env.llmModel{% else %}'gpt-5.4-mini'{% endif %},
                 provider: {
                   type: {% if enableEnv %}env.llmProvider{% else %}'open_ai'{% endif %},
                 },
